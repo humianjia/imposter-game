@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Imposter Sector</title>
+  <desc id="desc">A browser portal for imposter games.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#07111f" />
+      <stop offset="100%" stop-color="#101d35" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop offset="0%" stop-color="#ff5b2e" />
+      <stop offset="100%" stop-color="#d9ff57" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="170" cy="160" r="180" fill="#ff5b2e" opacity="0.15" />
+  <circle cx="1000" cy="160" r="190" fill="#71f5ff" opacity="0.12" />
+  <g opacity="0.08">
+    <path d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200M0 600h1200" stroke="#ffffff" />
+    <path d="M120 0v630M240 0v630M360 0v630M480 0v630M600 0v630M720 0v630M840 0v630M960 0v630M1080 0v630" stroke="#ffffff" />
+  </g>
+  <g transform="translate(120 140)">
+    <rect x="0" y="0" width="170" height="170" rx="38" fill="url(#accent)" />
+    <text x="85" y="110" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="78" fill="#07111f">IS</text>
+  </g>
+  <text x="120" y="420" font-family="Arial Black, Impact, sans-serif" font-size="92" fill="#ecf6ff">IMPOSTER SECTOR</text>
+  <text x="120" y="500" font-family="Segoe UI, Tahoma, sans-serif" font-size="34" fill="#9ab2cc">Play browser-based imposter games without the clutter.</text>
+</svg>
