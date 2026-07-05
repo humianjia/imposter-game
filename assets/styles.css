@@ -149,18 +149,28 @@ button {
 }
 
 .brand__mark {
-  display: grid;
-  place-items: center;
-  width: 2.7rem;
-  height: 2.7rem;
-  border-radius: 0.95rem;
-  background: linear-gradient(135deg, #ba4a2e, #d89b57);
-  color: #fff8f0;
-  font-family: var(--display);
-  font-size: 0.95rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  box-shadow: 0 10px 20px rgba(184, 69, 43, 0.16);
+  position: relative;
+  width: 2.95rem;
+  height: 2.95rem;
+  flex: 0 0 2.95rem;
+  border-radius: 1rem;
+  background: url("/assets/brand-mark.svg") center/cover no-repeat;
+  box-shadow: 0 12px 24px rgba(184, 69, 43, 0.14);
+  color: transparent;
+  font-size: 0;
+  overflow: hidden;
+  transform: rotate(-4deg);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.brand__mark::after {
+  content: "";
+  position: absolute;
+  inset: -8% 46% 58% -12%;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.34);
+  filter: blur(4px);
+  opacity: 0.85;
 }
 
 .brand__copy {
@@ -178,6 +188,12 @@ button {
 .brand__copy span {
   font-size: 0.7rem;
   color: var(--soft);
+}
+
+.brand:hover .brand__mark,
+.brand:focus-visible .brand__mark {
+  transform: rotate(0deg) translateY(-1px);
+  box-shadow: 0 16px 28px rgba(184, 69, 43, 0.16);
 }
 
 .nav {
